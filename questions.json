@@ -1,0 +1,42 @@
+{
+  "TypeScript": [
+    {
+      "question": "Which type means \"any value, but check it before use\"?",
+      "options": [
+        "any",
+        "unknown",
+        "never"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What makes a property optional?",
+      "options": [
+        "?",
+        "!",
+        "&"
+      ],
+      "answer": 0
+    }
+  ],
+  "General": [
+    {
+      "question": "How many minutes are in 2 hours?",
+      "options": [
+        "100",
+        "120",
+        "200"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which planet is closest to the Sun?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Mercury"
+      ],
+      "answer": 2
+    }
+  ]
+}
